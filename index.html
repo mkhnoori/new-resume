@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mohammad Khalid Noori — DevOps Engineer & AWS Solution Architect</title>
+<meta name="description" content="Mohammad Khalid Noori — DevOps Engineer & AWS Solution Architect with 6+ years architecting, automating, and operating secure, highly available cloud platforms." />
+<meta name="author" content="Mohammad Khalid Noori" />
+<meta name="theme-color" content="#05070b" />
+<meta name="color-scheme" content="dark" />
+<meta name="keywords" content="DevOps Engineer, AWS Solution Architect, SRE, Site Reliability, Kubernetes, EKS, Terraform, CI/CD, DevSecOps, Platform Engineering, Cloud Architecture, New York" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mohammad Khalid Noori — DevOps Engineer & AWS Solution Architect" />
+<meta property="og:description" content="DevOps · AWS · Kubernetes · Terraform · CI/CD · DevSecOps" />
+<meta property="og:image" content="https://mkhnoori.dev/photo.jpg" />
+<meta property="og:url" content="https://mkhnoori.dev/" />
+<meta name="twitter:image" content="https://mkhnoori.dev/photo.jpg" />
+<link rel="canonical" href="https://mkhnoori.dev/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mohammad Khalid Noori — DevOps Engineer & AWS Solution Architect" />
+<meta name="twitter:description" content="Architecting secure, highly available cloud platforms. AWS · Kubernetes · Terraform · CI/CD" />
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="%233dd68c"/><stop offset="0.5" stop-color="%235ee0ff"/><stop offset="1" stop-color="%23b8a5ff"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="%230a0d14"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="26" font-weight="700" fill="url(%23g)">mkh</text><circle cx="50" cy="16" r="4" fill="%237afcb4"/></svg>' />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+        },
+        colors: {
+          ink: { 950: '#05070b', 900: '#0a0d14', 800: '#10141c', 700: '#1a1f2b', 600: '#2a3040' },
+          accent: { 400: '#7afcb4', 500: '#3dd68c', 600: '#1fb26a' },
+          cyan: { glow: '#5ee0ff' },
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="styles.css" />
+<style>
+  /* Homepage-only flourishes */
+  .hero-canvas { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+  .orbit-wrap { position: relative; display: grid; place-items: center; width: 560px; height: 560px; max-width: 100%; margin: 0 auto; }
+  @media (max-width: 1024px) { .orbit-wrap { width: 420px; height: 420px; } .orbit.o1 { width: 260px; height: 260px; } .orbit.o2 { width: 340px; height: 340px; } .orbit.o3 { width: 420px; height: 420px; } }
+  @media (max-width: 640px) { .orbit-wrap { width: 320px; height: 320px; } .orbit.o1 { width: 200px; height: 200px; } .orbit.o2 { width: 260px; height: 260px; } .orbit.o3 { width: 320px; height: 320px; } }
+
+  /* Scroll-hint pill */
+  @keyframes scrollHint { 0%,100% { transform: translateY(0); opacity: .6; } 50% { transform: translateY(6px); opacity: 1; } }
+  .scroll-hint { animation: scrollHint 1.8s ease-in-out infinite; }
+
+  /* Nav card color tints */
+  .tint-about      { --accent:#7afcb4; --glow: rgba(122,252,180,.18); }
+  .tint-stack      { --accent:#5ee0ff; --glow: rgba(94,224,255,.18); }
+  .tint-experience { --accent:#b8a5ff; --glow: rgba(184,165,255,.18); }
+  .tint-projects   { --accent:#ffb86b; --glow: rgba(255,184,107,.18); }
+  .tint-certs      { --accent:#f78fb3; --glow: rgba(247,143,179,.18); }
+  .tint-contact    { --accent:#3dd68c; --glow: rgba(61,214,140,.18); }
+
+  /* Marquee letter big */
+  .big-marquee { font-size: clamp(3rem, 8vw, 6rem); font-weight: 900; letter-spacing: -.03em; white-space: nowrap; opacity: .06; }
+</style>
+</head>
+<body class="font-sans antialiased selection:bg-accent-500/30 selection:text-white noise">
+
+<!-- Scroll progress -->
+<div id="progress" class="progress"></div>
+
+<!-- Spotlight cursor -->
+<div id="cursorFollow" class="cursor-follow hidden md:block"></div>
+
+<!-- Blobs -->
+<div aria-hidden="true" class="blob animate-blob" style="top:-120px; left:-120px; width:520px; height:520px; background:#3dd68c;"></div>
+<div aria-hidden="true" class="blob animate-blob" style="top:30%; right:-160px; width:560px; height:560px; background:#5ee0ff; animation-delay:-6s; opacity:.3"></div>
+<div aria-hidden="true" class="blob animate-blob" style="bottom:-180px; left:30%; width:600px; height:600px; background:#b8a5ff; animation-delay:-12s; opacity:.22"></div>
+
+<!-- Grid backdrop -->
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 grid-bg animate-gridShift opacity-60 z-0"></div>
+
+<!-- NAV -->
+<header class="fixed top-0 left-0 right-0 z-40 backdrop-blur-xl bg-ink-950/60 border-b border-white/5">
+  <nav class="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-mono text-sm">
+      <span class="live-dot"></span>
+      <span class="text-white/90">mkh<span class="text-accent-400">.noori</span></span>
+      <span class="text-white/30">~$</span>
+    </a>
+    <ul class="hidden md:flex items-center gap-7 text-sm text-white/70">
+      <li><a href="about.html" class="link-underline hover:text-white">about</a></li>
+      <li><a href="stack.html" class="link-underline hover:text-white">stack</a></li>
+      <li><a href="experience.html" class="link-underline hover:text-white">experience</a></li>
+      <li><a href="projects.html" class="link-underline hover:text-white">projects</a></li>
+      <li><a href="certifications.html" class="link-underline hover:text-white">certs</a></li>
+      <li><a href="contact.html" class="link-underline hover:text-white">contact</a></li>
+    </ul>
+    <div class="hidden md:flex items-center gap-3">
+      <button id="paletteBtn" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 px-3 py-2 text-xs text-white/70 transition">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        Jump to
+        <span class="kbd">⌘K</span>
+      </button>
+      <a href="contact.html" class="inline-flex items-center gap-2 rounded-full bg-accent-500/15 border border-accent-500/30 hover:bg-accent-500/25 px-4 py-2 text-sm transition">
+        <span class="live-dot"></span>
+        <span class="text-accent-400 font-medium">Open to work</span>
+      </a>
+    </div>
+    <button id="menuBtn" class="md:hidden text-white/80 p-2" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-white/5 bg-ink-950/95">
+    <ul class="px-6 py-4 space-y-3 text-sm">
+      <li><a href="about.html" class="block text-white/80">about</a></li>
+      <li><a href="stack.html" class="block text-white/80">stack</a></li>
+      <li><a href="experience.html" class="block text-white/80">experience</a></li>
+      <li><a href="projects.html" class="block text-white/80">projects</a></li>
+      <li><a href="certifications.html" class="block text-white/80">certs</a></li>
+      <li><a href="contact.html" class="block text-white/80">contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top" class="relative z-10 page-in">
+
+  <!-- HERO -->
+  <section class="relative pt-28 pb-16 overflow-hidden">
+    <canvas id="particles" class="hero-canvas"></canvas>
+    <div class="relative mx-auto max-w-6xl px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <div class="flex flex-wrap items-center gap-3 mb-6 reveal">
+          <span class="chip"><span class="live-dot"></span> available · Q2 2026</span>
+          <span class="chip">📍 Valley Stream, NY · <span id="clock" class="text-accent-400">--:--</span></span>
+          <span class="chip">⚡ 6+ yrs in prod</span>
+        </div>
+        <p class="reveal text-accent-400 font-mono text-sm mb-3">// hello, I'm</p>
+        <h1 class="reveal hero-name font-black tracking-tight">
+          <span class="shine-text">Mohammad</span><br/>
+          <span class="gradient-text">Khalid Noori</span>
+        </h1>
+        <p class="reveal mt-6 text-xl sm:text-2xl text-white/90 font-semibold">
+          DevOps Engineer &amp; AWS Solution Architect
+        </p>
+        <p class="reveal mt-4 text-lg text-white/70 max-w-2xl leading-relaxed">
+          I architect, automate, and operate secure, highly available cloud platforms
+          for large-scale production systems — so teams ship faster and sleep better.
+          Pragmatic by habit, cloud-native by default.
+        </p>
+
+        <div class="reveal mt-8 flex flex-wrap items-center gap-3">
+          <a href="projects.html" class="magnetic inline-flex items-center gap-2 rounded-full bg-accent-500 text-ink-950 font-semibold px-5 py-3 hover:bg-accent-400 transition shadow-glow">
+            Explore my work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="contact.html" class="magnetic inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 px-5 py-3 transition">
+            Get in touch
+          </a>
+          <button id="paletteBtn2" class="inline-flex items-center gap-2 text-white/60 hover:text-white px-2 py-3 transition">
+            Press
+            <span class="kbd">⌘K</span>
+            to navigate
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="reveal mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div class="card p-5">
+            <div class="text-3xl font-bold gradient-text count-up" data-count="6" data-suffix="+">0</div>
+            <div class="text-xs text-white/60 mt-1 font-mono">years shipping</div>
+          </div>
+          <div class="card p-5">
+            <div class="text-3xl font-bold gradient-text count-up" data-count="6" data-suffix="×">0</div>
+            <div class="text-xs text-white/60 mt-1 font-mono">AWS &amp; IaC certs</div>
+          </div>
+          <div class="card p-5">
+            <div class="text-3xl font-bold gradient-text count-up" data-count="40" data-suffix="%">0</div>
+            <div class="text-xs text-white/60 mt-1 font-mono">faster deploys</div>
+          </div>
+          <div class="card p-5">
+            <div class="text-3xl font-bold gradient-text count-up" data-count="99.9" data-suffix="%">0</div>
+            <div class="text-xs text-white/60 mt-1 font-mono">uptime target</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Orbit photo -->
+      <div class="lg:col-span-5 reveal">
+        <div class="orbit-wrap">
+          <div class="orbit o1" style="position:absolute;"></div>
+          <div class="orbit o2" style="position:absolute;"></div>
+          <div class="orbit o3" style="position:absolute;"></div>
+          <div class="photo-wrap lg">
+            <img id="heroPhoto" src="photo.jpg" alt="Mohammad Khalid Noori"
+                 class="photo-img" onerror="this.style.display='none';document.getElementById('photoFallback').style.display='grid';" />
+            <div id="photoFallback" class="photo-fallback" style="display:none">MKN</div>
+            <span class="photo-ring"></span>
+            <span class="photo-status" title="Available for work"></span>
+          </div>
+        </div>
+        <div class="mt-6 text-center text-xs font-mono text-white/50">
+          <span class="live-dot mr-1"></span>
+          pipelines green · last deploy 2m ago
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint relative z-10 mx-auto mt-8 w-max">
+      <a href="#explore" class="flex items-center gap-2 text-xs font-mono text-white/50 hover:text-white/80 transition">
+        scroll to explore
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Marquee strip -->
+  <div class="reveal py-8 border-y border-white/5 bg-ink-950/40">
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>▸ AWS</span><span>▸ Kubernetes</span><span>▸ Terraform</span><span>▸ Docker</span>
+        <span>▸ Jenkins</span><span>▸ GitHub Actions</span><span>▸ Ansible</span><span>▸ Prometheus</span>
+        <span>▸ Grafana</span><span>▸ ELK</span><span>▸ Kafka</span><span>▸ Lambda</span>
+        <span>▸ EKS</span><span>▸ CloudFormation</span><span>▸ SageMaker</span><span>▸ Python</span>
+        <span>▸ AWS</span><span>▸ Kubernetes</span><span>▸ Terraform</span><span>▸ Docker</span>
+        <span>▸ Jenkins</span><span>▸ GitHub Actions</span><span>▸ Ansible</span><span>▸ Prometheus</span>
+        <span>▸ Grafana</span><span>▸ ELK</span><span>▸ Kafka</span><span>▸ Lambda</span>
+        <span>▸ EKS</span><span>▸ CloudFormation</span><span>▸ SageMaker</span><span>▸ Python</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIVE PIPELINE widget -->
+  <section class="py-20">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="mb-8 reveal flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <div class="section-label mb-3">// live pipeline</div>
+          <h2 class="section-h font-bold tracking-tight gradient-text">Build · deploy · observe — on repeat.</h2>
+          <p class="mt-3 text-white/60 max-w-2xl">A live recreation of the Jenkins flows I ship every day — auto-looping, auto-passing, with real-ish logs streaming in.</p>
+        </div>
+        <div class="hidden sm:block text-sm text-white/50 font-mono">$ tail -f /var/log/jenkins/console.log</div>
+      </div>
+
+      <div class="pipeline-card reveal">
+        <header class="pipeline-head">
+          <span class="jenkins-logo">J</span>
+          <span class="repo">mkhnoori/platform-api</span>
+          <span class="text-white/30">▸</span>
+          <span class="branch">main</span>
+          <span class="sha">#<span id="pl-sha">a7f3c2e</span></span>
+          <span class="build-num">build #<span id="pl-bnum">247</span></span>
+          <span class="spacer"></span>
+          <span class="status-pill" data-status="running" id="pl-status">running</span>
+        </header>
+
+        <div class="pipeline-body">
+          <div class="pipeline-progress" id="pl-progress"></div>
+          <div class="pipeline" id="pl-stages">
+
+            <div class="stage" data-stage="checkout" data-state="pending">
+              <div class="stage-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7M8.5 6h4a4 4 0 0 1 4 4v0"/></svg>
+              </div>
+              <div class="stage-label">checkout</div>
+              <div class="stage-time" data-sub="git"></div>
+            </div>
+
+            <div class="stage" data-stage="lint" data-state="pending">
+              <div class="stage-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h16"/><circle cx="18" cy="12" r="2.5"/></svg>
+              </div>
+              <div class="stage-label">lint</div>
+              <div class="stage-time" data-sub="eslint"></div>
+            </div>
+
+            <div class="stage" data-stage="test" data-state="pending">
+              <div class="stage-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6v4l4 11a3 3 0 0 1-3 4H8a3 3 0 0 1-3-4l4-11V3z"/><path d="M9 13h6"/></svg>
+              </div>
+              <div class="stage-label">test</div>
+              <div class="stage-time" data-sub="jest"></div>
+            </div>
+
+            <div class="stage" data-stage="build" data-state="pending">
+              <div class="stage-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg>
+              </div>
+              <div class="stage-label">build</div>
+              <div class="stage-time" data-sub="docker"></div>
+            </div>
+
+            <div class="stage" data-stage="scan" data-state="pending">
+              <div class="stage-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div class="stage-label">scan</div>
+              <div class="stage-time" data-sub="trivy"></div>
+            </div>
+
+            <div class="stage" data-stage="deploy" data-state="pending">
+              <div class="stage-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12c.5-5 3.5-8 7-8s6.5 3 7 8c.5 5-2.5 8-7 8s-7.5-3-7-8z"/><path d="M12 4c-2 2.5-3 5-3 8s1 5.5 3 8M12 4c2 2.5 3 5 3 8s-1 5.5-3 8M4 12h16"/></svg>
+              </div>
+              <div class="stage-label">deploy</div>
+              <div class="stage-time" data-sub="eks"></div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="build-log">
+          <div class="build-log-inner" id="pl-log"></div>
+        </div>
+
+        <footer class="pipeline-foot">
+          <span>agent: ec2-builder-03 · us-east-1</span>
+          <span class="hidden sm:inline">triggered by: push · main</span>
+          <span>took: <span id="pl-took">—</span></span>
+        </footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPLORE: section preview cards -->
+  <section id="explore" class="py-24 relative">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="mb-12 reveal flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <div class="section-label mb-3">// explore</div>
+          <h2 class="section-h font-bold tracking-tight gradient-text">Pick where you'd like to dive in.</h2>
+          <p class="mt-3 text-white/60 max-w-2xl">Each page is a deep-dive into one dimension of the work — bio, toolchain, career, production projects, credentials, and how to reach me.</p>
+        </div>
+        <div class="hidden sm:block text-sm text-white/50 font-mono">$ ls -la ./</div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- About -->
+        <a href="about.html" class="nav-card tint-about reveal">
+          <span class="nc-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+          <div class="nc-num">01 — about</div>
+          <div class="nc-title">Who I am</div>
+          <p class="nc-sub">Bio, philosophy, education, and how I approach platforms that scale.</p>
+          <div class="nc-meta">
+            <span class="chip">DevOps</span>
+            <span class="chip">AWS Architect</span>
+            <span class="chip">Platform</span>
+          </div>
+        </a>
+
+        <!-- Stack -->
+        <a href="stack.html" class="nav-card tint-stack reveal">
+          <span class="nc-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+          <div class="nc-num">02 — stack</div>
+          <div class="nc-title">Toolchain</div>
+          <p class="nc-sub">9 category cards and an icon grid — the production tools I actually ship with.</p>
+          <div class="nc-meta">
+            <span class="chip">Kubernetes</span>
+            <span class="chip">Terraform</span>
+            <span class="chip">Grafana</span>
+          </div>
+        </a>
+
+        <!-- Experience -->
+        <a href="experience.html" class="nav-card tint-experience reveal">
+          <span class="nc-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+          <div class="nc-num">03 — experience</div>
+          <div class="nc-title">Career path</div>
+          <p class="nc-sub">Uber, Epsilon — 6+ years from Linux SysAdmin → Solutions Architect → DevOps.</p>
+          <div class="nc-meta">
+            <span class="chip">Uber</span>
+            <span class="chip">Epsilon</span>
+            <span class="chip">2019 → now</span>
+          </div>
+        </a>
+
+        <!-- Projects -->
+        <a href="projects.html" class="nav-card tint-projects reveal">
+          <span class="nc-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+          <div class="nc-num">04 — projects</div>
+          <div class="nc-title">Production work</div>
+          <p class="nc-sub">13 case studies across DevOps, Solutions Arch, SRE, MLOps — filterable.</p>
+          <div class="nc-meta">
+            <span class="chip">MTTR −83%</span>
+            <span class="chip">−40% spend</span>
+            <span class="chip">99.99% SLA</span>
+          </div>
+        </a>
+
+        <!-- Certifications -->
+        <a href="certifications.html" class="nav-card tint-certs reveal">
+          <span class="nc-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+          <div class="nc-num">05 — certs</div>
+          <div class="nc-title">Credentials</div>
+          <p class="nc-sub">6 industry certifications across AWS, HashiCorp, and Red Hat.</p>
+          <div class="nc-meta">
+            <span class="chip">AWS × 4</span>
+            <span class="chip">Terraform</span>
+            <span class="chip">RHCSA</span>
+          </div>
+        </a>
+
+        <!-- Contact -->
+        <a href="contact.html" class="nav-card tint-contact reveal">
+          <span class="nc-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+          <div class="nc-num">06 — contact</div>
+          <div class="nc-title">Let's talk</div>
+          <p class="nc-sub">Email, phone, LinkedIn, GitHub, and a downloadable résumé.</p>
+          <div class="nc-meta">
+            <span class="chip">open to work</span>
+            <span class="chip">full-time / contract</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Big background word marquee -->
+  <section class="relative py-12 overflow-hidden select-none">
+    <div class="marquee">
+      <div class="marquee-track big-marquee">
+        <span>DEVOPS · SRE · AWS ·</span>
+        <span>KUBERNETES · TERRAFORM ·</span>
+        <span>PLATFORM ENGINEERING ·</span>
+        <span>DEVOPS · SRE · AWS ·</span>
+        <span>KUBERNETES · TERRAFORM ·</span>
+        <span>PLATFORM ENGINEERING ·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA strip -->
+  <section class="py-24">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <div class="section-label mb-3 reveal">// let's build</div>
+      <h2 class="reveal section-h font-bold tracking-tight gradient-text">Ready to ship reliable platforms.</h2>
+      <p class="reveal mt-5 text-white/70 max-w-2xl mx-auto">
+        Open to senior DevOps, Platform, SRE, and Solution Architect roles — full-time or contract.
+      </p>
+      <div class="reveal mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a href="mailto:mkh.noori@gmail.com" class="magnetic inline-flex items-center gap-2 rounded-full bg-accent-500 text-ink-950 font-semibold px-5 py-3 hover:bg-accent-400 transition shadow-glow">
+          Email me
+        </a>
+        <a href="Noori_DevOps_Engineer_Resume.pdf" download class="magnetic inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 px-5 py-3 transition">
+          Download résumé
+          <span class="text-white/40 text-xs font-mono">.pdf</span>
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 text-white/60 hover:text-white px-2 py-3 transition">
+          all contact options →
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="border-t border-white/5 py-10 relative z-10">
+  <div class="mx-auto max-w-6xl px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-white/50">
+    <div class="font-mono">© <span id="year"></span> mohammad khalid noori · devops · aws · sre</div>
+    <a href="#top" class="font-mono hover:text-white">back to top ↑</a>
+  </div>
+</footer>
+
+<!-- Command palette -->
+<div id="palette" class="palette-backdrop" role="dialog" aria-modal="true">
+  <div class="palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a page…  (type to search)" autofocus />
+    <div id="paletteList" class="palette-list"></div>
+    <div class="flex items-center justify-between px-4 py-2 border-t border-white/5 text-[11px] text-white/40 font-mono">
+      <div class="flex gap-3"><span><span class="kbd">↑↓</span> navigate</span><span><span class="kbd">↵</span> select</span></div>
+      <span><span class="kbd">esc</span> close</span>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

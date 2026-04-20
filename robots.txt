@@ -1,0 +1,5 @@
+# robots.txt for mkhnoori.dev
+User-agent: *
+Allow: /
+
+Sitemap: https://mkhnoori.dev/sitemap.xml

@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects · Mohammad Khalid Noori</title>
+<meta name="description" content="Production-grade case studies across DevOps, Solutions Architecture, SRE, and MLOps." />
+<meta name="theme-color" content="#05070b" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://mkhnoori.dev/projects.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Projects · Mohammad Khalid Noori" />
+<meta property="og:description" content="Production-grade case studies across DevOps, Solutions Architecture, SRE, and MLOps." />
+<meta property="og:image" content="https://mkhnoori.dev/photo.jpg" />
+<meta property="og:url" content="https://mkhnoori.dev/projects.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Projects · Mohammad Khalid Noori" />
+<meta name="twitter:image" content="https://mkhnoori.dev/photo.jpg" />
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="%233dd68c"/><stop offset="0.5" stop-color="%235ee0ff"/><stop offset="1" stop-color="%23b8a5ff"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="%230a0d14"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="26" font-weight="700" fill="url(%23g)">mkh</text><circle cx="50" cy="16" r="4" fill="%237afcb4"/></svg>' />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Inter','ui-sans-serif','system-ui'], mono: ['JetBrains Mono','ui-monospace','monospace'] },
+    colors: { ink:{950:'#05070b',900:'#0a0d14',800:'#10141c',700:'#1a1f2b',600:'#2a3040'}, accent:{400:'#7afcb4',500:'#3dd68c',600:'#1fb26a'}, cyan:{glow:'#5ee0ff'} },
+  }}};
+</script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans antialiased selection:bg-accent-500/30 selection:text-white noise">
+
+<div id="progress" class="progress"></div>
+<div id="cursorFollow" class="cursor-follow hidden md:block"></div>
+<div aria-hidden="true" class="blob animate-blob" style="top:-120px; left:-120px; width:520px; height:520px; background:#3dd68c;"></div>
+<div aria-hidden="true" class="blob animate-blob" style="top:30%; right:-160px; width:560px; height:560px; background:#5ee0ff; animation-delay:-6s; opacity:.3"></div>
+<div aria-hidden="true" class="blob animate-blob" style="bottom:-180px; left:30%; width:600px; height:600px; background:#b8a5ff; animation-delay:-12s; opacity:.22"></div>
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 grid-bg animate-gridShift opacity-60 z-0"></div>
+
+<header class="fixed top-0 left-0 right-0 z-40 backdrop-blur-xl bg-ink-950/60 border-b border-white/5">
+  <nav class="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-mono text-sm">
+      <span class="live-dot"></span>
+      <span class="text-white/90">mkh<span class="text-accent-400">.noori</span></span>
+      <span class="text-white/30">~$</span>
+    </a>
+    <ul class="hidden md:flex items-center gap-7 text-sm text-white/70">
+      <li><a href="about.html" class="link-underline hover:text-white">about</a></li>
+      <li><a href="stack.html" class="link-underline hover:text-white">stack</a></li>
+      <li><a href="experience.html" class="link-underline hover:text-white">experience</a></li>
+      <li><a href="projects.html" class="link-underline text-white">projects</a></li>
+      <li><a href="certifications.html" class="link-underline hover:text-white">certs</a></li>
+      <li><a href="contact.html" class="link-underline hover:text-white">contact</a></li>
+    </ul>
+    <div class="hidden md:flex items-center gap-3">
+      <button id="paletteBtn" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 px-3 py-2 text-xs text-white/70 transition">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        Jump to <span class="kbd">⌘K</span>
+      </button>
+      <a href="contact.html" class="inline-flex items-center gap-2 rounded-full bg-accent-500/15 border border-accent-500/30 hover:bg-accent-500/25 px-4 py-2 text-sm transition">
+        <span class="live-dot"></span><span class="text-accent-400 font-medium">Open to work</span>
+      </a>
+    </div>
+    <button id="menuBtn" class="md:hidden text-white/80 p-2" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-white/5 bg-ink-950/95">
+    <ul class="px-6 py-4 space-y-3 text-sm">
+      <li><a href="about.html" class="block text-white/80">about</a></li>
+      <li><a href="stack.html" class="block text-white/80">stack</a></li>
+      <li><a href="experience.html" class="block text-white/80">experience</a></li>
+      <li><a href="projects.html" class="block text-white">projects</a></li>
+      <li><a href="certifications.html" class="block text-white/80">certs</a></li>
+      <li><a href="contact.html" class="block text-white/80">contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="relative z-10 page-in">
+
+  <!-- Header -->
+  <section class="pt-32 pb-8">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="flex items-center gap-2 text-xs font-mono text-white/40 reveal">
+        <a href="index.html" class="hover:text-white">~</a> /
+        <span class="text-white/80">projects</span>
+      </div>
+      <div class="mt-4 reveal">
+        <div class="section-label mb-3">// projects</div>
+        <h1 class="text-4xl sm:text-6xl font-black tracking-tight"><span class="gradient-text">Production-grade projects</span></h1>
+        <p class="mt-5 text-white/70 max-w-2xl">Selected work across DevOps, Solutions Architecture, SRE, and MLOps — shipped in real production environments.</p>
+      </div>
+
+      <!-- Filter pills -->
+      <div class="reveal mt-8 flex flex-wrap items-center gap-2" role="tablist" aria-label="Project categories">
+        <button class="proj-filter chip active" data-filter="all">All</button>
+        <button class="proj-filter chip" data-filter="devops">DevOps</button>
+        <button class="proj-filter chip" data-filter="arch">Solutions Architecture</button>
+        <button class="proj-filter chip" data-filter="sre">SRE</button>
+        <button class="proj-filter chip" data-filter="mlops">MLOps</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grid -->
+  <section class="pb-12">
+    <div class="mx-auto max-w-6xl px-6">
+      <div id="projectsGrid" class="grid md:grid-cols-2 gap-5">
+
+        <!-- DEVOPS -->
+        <article class="card p-6 reveal tilt proj" data-cat="devops">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-accent-400">⚙ devops</span>
+              <span class="text-xs font-mono text-accent-400">featured</span>
+            </div>
+            <h3 class="text-xl font-semibold">GitOps Multi-Cluster EKS Platform</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Multi-cluster EKS platform managed with ArgoCD hub-spoke GitOps. Progressive delivery with
+              Argo Rollouts (blue/green &amp; canary), signed container images via Cosign, admission
+              policies with Kyverno, and runtime threat detection with Falco.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-accent-400">▸</span>5× faster, safer rollouts with automated SLO-gated promotion</li>
+              <li class="flex gap-2"><span class="text-accent-400">▸</span>100% signed-image policy enforced at admission</li>
+              <li class="flex gap-2"><span class="text-accent-400">▸</span>Drift-free clusters from a single Git source of truth</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">EKS</span><span class="chip">ArgoCD</span>
+              <span class="chip">Argo Rollouts</span><span class="chip">Kyverno</span>
+              <span class="chip">Falco</span><span class="chip">Cosign</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="devops">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-accent-400">⚙ devops</span>
+              <span class="text-xs font-mono text-accent-400">6× faster CI</span>
+            </div>
+            <h3 class="text-xl font-semibold">Self-Service Developer Platform</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Internal developer portal built on Backstage + Crossplane. Engineers spin up
+              preview environments on every PR — seeded data, synthetic traffic, automatic teardown.
+              A shared GitHub Actions library standardized CI across 30+ services.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-accent-400">▸</span>CI time reduced 6× through reusable workflows and smart caching</li>
+              <li class="flex gap-2"><span class="text-accent-400">▸</span>Time-to-first-deploy for new services: days → minutes</li>
+              <li class="flex gap-2"><span class="text-accent-400">▸</span>PR-scoped preview namespaces with zero manual ops</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Backstage</span><span class="chip">Crossplane</span>
+              <span class="chip">GitHub Actions</span><span class="chip">Terraform</span>
+              <span class="chip">Helm</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="devops">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-accent-400">⚙ devops</span>
+              <span class="text-xs font-mono text-accent-400">−40% deploy time</span>
+            </div>
+            <h3 class="text-xl font-semibold">Serverless Cloud Automation</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Serverless workflows with Lambda, API Gateway, and Step Functions for operational
+              automation — environment hygiene, compliance checks, and event-based scaling.
+              Reduced deployment time by 40% using Terraform modules and Python.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Lambda</span><span class="chip">API Gateway</span>
+              <span class="chip">Step Functions</span><span class="chip">Terraform</span>
+              <span class="chip">Python</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="devops">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-accent-400">⚙ devops</span>
+              <span class="text-xs font-mono text-accent-400">compliance-by-default</span>
+            </div>
+            <h3 class="text-xl font-semibold">Cloud Security Compliance Pipeline</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Automated compliance guardrails via AWS Config rules, GuardDuty findings, and
+              Security Hub aggregation. Strengthened workload protection with IAM boundary
+              policies, KMS key rotation, and WAF rate-limiting.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">AWS Config</span><span class="chip">GuardDuty</span>
+              <span class="chip">Security Hub</span><span class="chip">IAM</span>
+              <span class="chip">KMS</span><span class="chip">WAF</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- SOLUTIONS ARCH -->
+        <article class="card p-6 reveal tilt proj" data-cat="arch">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-cyan-glow">🏛 solutions arch</span>
+              <span class="text-xs font-mono text-cyan-glow">RPO &lt; 1m · RTO &lt; 5m</span>
+            </div>
+            <h3 class="text-xl font-semibold">Multi-Region Active-Active DR Architecture</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Designed an active-active, multi-region architecture across us-east-1 and us-west-2.
+              Route 53 latency-based routing, DynamoDB Global Tables, Aurora Global Database,
+              and cross-region replicated S3 — enterprise-grade disaster recovery.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-cyan-glow">▸</span>99.99% SLA with zero-downtime regional failover</li>
+              <li class="flex gap-2"><span class="text-cyan-glow">▸</span>Game-day validated failover runbooks</li>
+              <li class="flex gap-2"><span class="text-cyan-glow">▸</span>Fully codified with Terraform modules</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Route 53</span><span class="chip">Aurora Global</span>
+              <span class="chip">DynamoDB Global</span><span class="chip">S3 CRR</span>
+              <span class="chip">Terraform</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="arch">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-cyan-glow">🏛 solutions arch</span>
+              <span class="text-xs font-mono text-cyan-glow">−40% AWS spend</span>
+            </div>
+            <h3 class="text-xl font-semibold">Enterprise Cloud Cost Optimization</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Led an organization-wide AWS spend reduction program. Right-sized EC2/RDS,
+              migrated workloads to Graviton &amp; Spot, adopted Savings Plans, and tightened
+              S3 lifecycle &amp; intelligent-tiering policies. Cost-per-transaction dashboards
+              gave teams real-time financial visibility.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-cyan-glow">▸</span>40% sustained reduction in AWS monthly spend</li>
+              <li class="flex gap-2"><span class="text-cyan-glow">▸</span>Karpenter auto-scaling consolidated 30% of EKS nodes</li>
+              <li class="flex gap-2"><span class="text-cyan-glow">▸</span>FinOps dashboards with Grafana + Cost Explorer API</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Savings Plans</span><span class="chip">Graviton</span>
+              <span class="chip">Spot</span><span class="chip">Karpenter</span>
+              <span class="chip">S3 Lifecycle</span><span class="chip">FinOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="arch">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-cyan-glow">🏛 solutions arch</span>
+              <span class="text-xs font-mono text-cyan-glow">zero-trust</span>
+            </div>
+            <h3 class="text-xl font-semibold">Zero-Trust Network on AWS Organizations</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Multi-account AWS Organizations landing zone with Transit Gateway hub-spoke,
+              VPC endpoints, PrivateLink for partner integrations, AWS Network Firewall,
+              and SCPs. Fine-grained IAM with permission boundaries and cross-account role
+              assumption for separation of duties.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Organizations</span><span class="chip">Transit Gateway</span>
+              <span class="chip">PrivateLink</span><span class="chip">SCPs</span>
+              <span class="chip">Network Firewall</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="arch">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-cyan-glow">🏛 solutions arch</span>
+              <span class="text-xs font-mono text-cyan-glow">−30% latency</span>
+            </div>
+            <h3 class="text-xl font-semibold">Event-Driven Streaming Analytics Platform</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Real-time streaming platform with Kafka + Kinesis feeding a Lambda-backed
+              analytics pipeline. S3 + Glue + Athena data lake with schema registry and
+              Apache Iceberg tables. Cut end-to-end data latency by 30%.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Kafka</span><span class="chip">Kinesis</span>
+              <span class="chip">Lambda</span><span class="chip">Glue</span>
+              <span class="chip">Athena</span><span class="chip">Iceberg</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- SRE -->
+        <article class="card p-6 reveal tilt proj" data-cat="sre">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-fuchsia-300">📡 sre</span>
+              <span class="text-xs font-mono text-fuchsia-300">MTTR &lt; 7m</span>
+            </div>
+            <h3 class="text-xl font-semibold">SLO-Driven Reliability Platform</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Introduced SLO-as-code with error-budget policies and multi-window burn-rate
+              alerting (fast + slow) aligned to Google SRE practice. Golden-signal dashboards
+              per service, on-call rotation with action-item-driven post-mortems.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>MTTR cut from 42 min → under 7 min</li>
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Error budgets drive prioritization, not heroics</li>
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Alert noise reduced ~65% via burn-rate tuning</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Prometheus</span><span class="chip">Grafana</span>
+              <span class="chip">Sloth</span><span class="chip">PagerDuty</span>
+              <span class="chip">SLO</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="sre">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-fuchsia-300">📡 sre</span>
+              <span class="text-xs font-mono text-fuchsia-300">chaos-tested</span>
+            </div>
+            <h3 class="text-xl font-semibold">Chaos Engineering Program</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Lightweight, scheduled chaos experiments with AWS FIS and Chaos Mesh in staging
+              and game-day exercises in prod. Validated failover behavior, autoscaling
+              response, and dependency timeouts — every finding converted into a
+              post-mortem action item.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Quarterly game days with cross-team participation</li>
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Incident volume dropped ~30% after hardening cycles</li>
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Runbook coverage increased from 40% → 92%</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">AWS FIS</span><span class="chip">Chaos Mesh</span>
+              <span class="chip">Runbooks</span><span class="chip">Game Days</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="sre">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-fuchsia-300">📡 sre</span>
+              <span class="text-xs font-mono text-fuchsia-300">unified signals</span>
+            </div>
+            <h3 class="text-xl font-semibold">Observability-as-Code</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              End-to-end observability wired from day one. OpenTelemetry instrumentation
+              across services, metrics in Prometheus, logs in Loki, traces in Grafana Tempo —
+              all dashboards and alerts version-controlled as Jsonnet / Terraform.
+            </p>
+            <ul class="mt-3 text-white/70 text-sm space-y-1">
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Single pane of glass across fleet in Grafana</li>
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Dashboards reviewed in PR — no snowflakes</li>
+              <li class="flex gap-2"><span class="text-fuchsia-300">▸</span>Cost-aware retention policies across tiers</li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">OpenTelemetry</span><span class="chip">Prometheus</span>
+              <span class="chip">Grafana</span><span class="chip">Loki</span>
+              <span class="chip">Tempo</span><span class="chip">Jsonnet</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card p-6 reveal tilt proj" data-cat="sre">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-fuchsia-300">📡 sre</span>
+              <span class="text-xs font-mono text-fuchsia-300">self-healing</span>
+            </div>
+            <h3 class="text-xl font-semibold">Auto-Remediation &amp; Runbook Automation</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              Event-driven auto-remediation with Lambda &amp; Step Functions triggered by
+              CloudWatch alarms. Rinse-and-repeat fixes — scale-outs, rolling restarts,
+              disk cleanups — happen without paging humans.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">CloudWatch</span><span class="chip">Lambda</span>
+              <span class="chip">Step Functions</span><span class="chip">SSM</span>
+              <span class="chip">PagerDuty</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- MLOPS -->
+        <article class="card p-6 reveal tilt proj" data-cat="mlops">
+          <div class="tilt-inner">
+            <div class="flex items-center justify-between mb-4">
+              <span class="chip text-purple-300">🧠 mlops</span>
+              <span class="text-xs font-mono text-purple-300">training → inference</span>
+            </div>
+            <h3 class="text-xl font-semibold">ML &amp; DL Initiatives</h3>
+            <p class="mt-2 text-white/70 text-sm">
+              End-to-end ML workflows: Scikit-learn pipelines with GridSearchCV tuning,
+              DNNs/CNNs in TensorFlow with TensorBoard &amp; callbacks, and production
+              inference endpoints on SageMaker. Rekognition, Textract, and Comprehend for
+              image/text analysis.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">SageMaker</span><span class="chip">TensorFlow</span>
+              <span class="chip">Scikit-learn</span><span class="chip">Rekognition</span>
+              <span class="chip">Textract</span><span class="chip">Comprehend</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Next-page CTA -->
+  <section class="py-16">
+    <div class="mx-auto max-w-6xl px-6 flex flex-wrap items-center justify-between gap-4 reveal">
+      <p class="text-white/60">Next up — <span class="text-white">the credentials behind it all.</span></p>
+      <a href="certifications.html" class="magnetic inline-flex items-center gap-2 rounded-full bg-accent-500 text-ink-950 font-semibold px-5 py-3 hover:bg-accent-400 transition shadow-glow">
+        See certifications
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="border-t border-white/5 py-10 relative z-10">
+  <div class="mx-auto max-w-6xl px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-white/50">
+    <div class="font-mono">© <span id="year"></span> mohammad khalid noori · devops · aws · sre</div>
+    <a href="index.html" class="font-mono hover:text-white">← home</a>
+  </div>
+</footer>
+
+<div id="palette" class="palette-backdrop" role="dialog" aria-modal="true">
+  <div class="palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a page…  (type to search)" autofocus />
+    <div id="paletteList" class="palette-list"></div>
+    <div class="flex items-center justify-between px-4 py-2 border-t border-white/5 text-[11px] text-white/40 font-mono">
+      <div class="flex gap-3"><span><span class="kbd">↑↓</span> navigate</span><span><span class="kbd">↵</span> select</span></div>
+      <span><span class="kbd">esc</span> close</span>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

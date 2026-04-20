@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact · Mohammad Khalid Noori</title>
+<meta name="description" content="Get in touch — email, phone, LinkedIn, GitHub, and résumé download." />
+<meta name="theme-color" content="#05070b" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://mkhnoori.dev/contact.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Contact · Mohammad Khalid Noori" />
+<meta property="og:description" content="Get in touch — email, phone, LinkedIn, GitHub, and résumé download." />
+<meta property="og:image" content="https://mkhnoori.dev/photo.jpg" />
+<meta property="og:url" content="https://mkhnoori.dev/contact.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Contact · Mohammad Khalid Noori" />
+<meta name="twitter:image" content="https://mkhnoori.dev/photo.jpg" />
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="%233dd68c"/><stop offset="0.5" stop-color="%235ee0ff"/><stop offset="1" stop-color="%23b8a5ff"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="%230a0d14"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="26" font-weight="700" fill="url(%23g)">mkh</text><circle cx="50" cy="16" r="4" fill="%237afcb4"/></svg>' />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Inter','ui-sans-serif','system-ui'], mono: ['JetBrains Mono','ui-monospace','monospace'] },
+    colors: { ink:{950:'#05070b',900:'#0a0d14',800:'#10141c',700:'#1a1f2b',600:'#2a3040'}, accent:{400:'#7afcb4',500:'#3dd68c',600:'#1fb26a'}, cyan:{glow:'#5ee0ff'} },
+  }}};
+</script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans antialiased selection:bg-accent-500/30 selection:text-white noise">
+
+<div id="progress" class="progress"></div>
+<div id="cursorFollow" class="cursor-follow hidden md:block"></div>
+<div aria-hidden="true" class="blob animate-blob" style="top:-120px; left:-120px; width:520px; height:520px; background:#3dd68c;"></div>
+<div aria-hidden="true" class="blob animate-blob" style="top:30%; right:-160px; width:560px; height:560px; background:#5ee0ff; animation-delay:-6s; opacity:.3"></div>
+<div aria-hidden="true" class="blob animate-blob" style="bottom:-180px; left:30%; width:600px; height:600px; background:#b8a5ff; animation-delay:-12s; opacity:.22"></div>
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 grid-bg animate-gridShift opacity-60 z-0"></div>
+
+<header class="fixed top-0 left-0 right-0 z-40 backdrop-blur-xl bg-ink-950/60 border-b border-white/5">
+  <nav class="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-mono text-sm">
+      <span class="live-dot"></span>
+      <span class="text-white/90">mkh<span class="text-accent-400">.noori</span></span>
+      <span class="text-white/30">~$</span>
+    </a>
+    <ul class="hidden md:flex items-center gap-7 text-sm text-white/70">
+      <li><a href="about.html" class="link-underline hover:text-white">about</a></li>
+      <li><a href="stack.html" class="link-underline hover:text-white">stack</a></li>
+      <li><a href="experience.html" class="link-underline hover:text-white">experience</a></li>
+      <li><a href="projects.html" class="link-underline hover:text-white">projects</a></li>
+      <li><a href="certifications.html" class="link-underline hover:text-white">certs</a></li>
+      <li><a href="contact.html" class="link-underline text-white">contact</a></li>
+    </ul>
+    <div class="hidden md:flex items-center gap-3">
+      <button id="paletteBtn" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 px-3 py-2 text-xs text-white/70 transition">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        Jump to <span class="kbd">⌘K</span>
+      </button>
+      <a href="mailto:mkh.noori@gmail.com" class="inline-flex items-center gap-2 rounded-full bg-accent-500/15 border border-accent-500/30 hover:bg-accent-500/25 px-4 py-2 text-sm transition">
+        <span class="live-dot"></span><span class="text-accent-400 font-medium">Email me</span>
+      </a>
+    </div>
+    <button id="menuBtn" class="md:hidden text-white/80 p-2" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-white/5 bg-ink-950/95">
+    <ul class="px-6 py-4 space-y-3 text-sm">
+      <li><a href="about.html" class="block text-white/80">about</a></li>
+      <li><a href="stack.html" class="block text-white/80">stack</a></li>
+      <li><a href="experience.html" class="block text-white/80">experience</a></li>
+      <li><a href="projects.html" class="block text-white/80">projects</a></li>
+      <li><a href="certifications.html" class="block text-white/80">certs</a></li>
+      <li><a href="contact.html" class="block text-white">contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="relative z-10 page-in">
+
+  <!-- Header -->
+  <section class="pt-32 pb-10">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="flex items-center gap-2 text-xs font-mono text-white/40 reveal">
+        <a href="index.html" class="hover:text-white">~</a> /
+        <span class="text-white/80">contact</span>
+      </div>
+      <div class="mt-4 text-center reveal">
+        <div class="section-label mb-3">// contact</div>
+        <h1 class="text-4xl sm:text-6xl font-black tracking-tight"><span class="gradient-text">Let's build something reliable.</span></h1>
+        <p class="mt-5 text-white/70 max-w-2xl mx-auto">
+          Open to senior DevOps, Platform, SRE, and Solution Architect roles —
+          full-time or contract. Reach out if you want a pragmatic hand on your cloud infrastructure.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Primary contact chips -->
+  <section class="py-6">
+    <div class="mx-auto max-w-4xl px-6 flex flex-wrap items-center justify-center gap-3 reveal">
+      <a href="mailto:mkh.noori@gmail.com" class="magnetic inline-flex items-center gap-2 rounded-full bg-accent-500 text-ink-950 font-semibold px-5 py-3 hover:bg-accent-400 transition shadow-glow">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
+        mkh.noori@gmail.com
+      </a>
+      <a href="tel:+15168177406" class="magnetic inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 px-5 py-3 transition">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.34 1.77.66 2.6a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.48-1.48a2 2 0 012.11-.45c.83.32 1.7.54 2.6.66A2 2 0 0122 16.92z"/></svg>
+        +1 (516) 817-7406
+      </a>
+      <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Valley Stream, NY
+      </span>
+    </div>
+  </section>
+
+  <!-- Channel cards -->
+  <section class="py-10">
+    <div class="mx-auto max-w-5xl px-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <a href="mailto:mkh.noori@gmail.com" class="card p-6 reveal block hover:border-accent-500/30">
+        <div class="section-label mb-2">email</div>
+        <h3 class="font-semibold text-lg">Send a message</h3>
+        <p class="text-white/60 text-sm mt-1 break-all">mkh.noori@gmail.com</p>
+      </a>
+      <a href="tel:+15168177406" class="card p-6 reveal block hover:border-accent-500/30">
+        <div class="section-label mb-2">phone</div>
+        <h3 class="font-semibold text-lg">Call me</h3>
+        <p class="text-white/60 text-sm mt-1">+1 (516) 817-7406</p>
+      </a>
+      <a href="https://www.linkedin.com/in/mkhnoori/" target="_blank" rel="noopener" class="card p-6 reveal block hover:border-accent-500/30">
+        <div class="section-label mb-2">linkedin</div>
+        <h3 class="font-semibold text-lg">Connect on LinkedIn</h3>
+        <p class="text-white/60 text-sm mt-1">/in/mkhnoori</p>
+      </a>
+      <a href="https://github.com/mkhnoori" target="_blank" rel="noopener" class="card p-6 reveal block hover:border-accent-500/30">
+        <div class="section-label mb-2">github</div>
+        <h3 class="font-semibold text-lg">See my code</h3>
+        <p class="text-white/60 text-sm mt-1">github.com/mkhnoori</p>
+      </a>
+      <a href="Noori_DevOps_Engineer_Resume.pdf" download class="card p-6 reveal block hover:border-accent-500/30">
+        <div class="section-label mb-2">résumé · pdf</div>
+        <h3 class="font-semibold text-lg">Download résumé (.pdf)</h3>
+        <p class="text-white/60 text-sm mt-1">Latest, no login required</p>
+      </a>
+      <a href="Noori_DevOps_Engineer_Resume.docx" download class="card p-6 reveal block hover:border-accent-500/30">
+        <div class="section-label mb-2">résumé · docx</div>
+        <h3 class="font-semibold text-lg">Download résumé (.docx)</h3>
+        <p class="text-white/60 text-sm mt-1">Editable Word format</p>
+      </a>
+      <div class="card p-6 reveal">
+        <div class="section-label mb-2">availability</div>
+        <h3 class="font-semibold text-lg">Open to work — Q2 2026</h3>
+        <p class="text-white/60 text-sm mt-1">Full-time or contract · US remote</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Response time strip -->
+  <section class="py-16">
+    <div class="mx-auto max-w-4xl px-6 text-center reveal">
+      <div class="flex items-center justify-center gap-2 text-xs font-mono text-white/40">
+        <span class="live-dot"></span>
+        typically responds within 24 hours
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="border-t border-white/5 py-10 relative z-10">
+  <div class="mx-auto max-w-6xl px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-white/50">
+    <div class="font-mono">© <span id="year"></span> mohammad khalid noori · devops · aws · sre</div>
+    <a href="index.html" class="font-mono hover:text-white">← home</a>
+  </div>
+</footer>
+
+<div id="palette" class="palette-backdrop" role="dialog" aria-modal="true">
+  <div class="palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a page…  (type to search)" autofocus />
+    <div id="paletteList" class="palette-list"></div>
+    <div class="flex items-center justify-between px-4 py-2 border-t border-white/5 text-[11px] text-white/40 font-mono">
+      <div class="flex gap-3"><span><span class="kbd">↑↓</span> navigate</span><span><span class="kbd">↵</span> select</span></div>
+      <span><span class="kbd">esc</span> close</span>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
